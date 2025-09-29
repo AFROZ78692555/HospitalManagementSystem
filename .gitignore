@@ -1,0 +1,23 @@
+# Backend (Spring)
+springboot-app/target/
+springboot-app/.mvn/
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+
+# Frontend (React)
+react-frontend/node_modules/
+react-frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+Thumbs.db
+
+# Env / Secrets
+*.env
+.env*
